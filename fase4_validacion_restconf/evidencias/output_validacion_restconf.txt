@@ -1,0 +1,13 @@
+=== VALIDACION RESTCONF ===
+Script: validacion_restconf.py
+Fecha/Hora: 2026-06-20 03:24:23.331363
+Hostname VM: labvm
+===========================
+
+Verificando Hostname (RTR-FRIGOSUR): [OK]
+Verificando IP Loopback (10.1.1.1): [OK]
+Verificando Descripcion WAN (Enlace-WAN-Santiago): [OK]
+Verificando Servidor NTP (1.1.1.1): [OK]
+
+Criterios cumplidos: 4/4
+RESULTADO GLOBAL: CONFORME
