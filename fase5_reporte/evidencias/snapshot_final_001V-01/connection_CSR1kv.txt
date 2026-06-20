@@ -1,0 +1,24 @@
+[2026-06-20 03:44:51,137] +++ CSR1kv logfile evidencias/snapshot_final_001V-01/connection_CSR1kv.txt +++
+[2026-06-20 03:44:51,137] +++ Unicon plugin iosxe +++
+Warning: Permanently added '192.168.56.101' (RSA) to the list of known hosts.
+
+[2026-06-20 03:44:51,382] +++ connection to spawn: ssh -l cisco -o KexAlgorithms=diffie-hellman-group14-sha1 -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null 192.168.56.101 22, id: 140057421675152 +++
+[2026-06-20 03:44:51,382] connection to CSR1kv
+Password: 
+
+*                                           *
+**                                         **
+***                                       ***
+***  Cisco Networking Academy             ***
+***   Emerging Technologies Workshop:     ***
+***    Model Driven Programmability       ***
+***                                       ***
+***  This software is provided for        ***
+***   Educational Purposes                ***
+***    Only in Networking Academies       ***
+***                                       ***
+**                                         **
+*                                           *
+
+
+% 22 is not an open connectionConnection to 192.168.56.101 closed by remote host.

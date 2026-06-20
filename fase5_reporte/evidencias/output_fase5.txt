@@ -1,0 +1,23 @@
+==================================================
+        CERTIFICADO DE COMPLIANCE
+==================================================
+Empresa Cliente : Frigorifico del Sur SpA
+Hostname        : RTR-FRIGOSUR
+Ingeniero       : Gonzalo Abarca Urrutia (001V-01)
+Fecha de Emision: 2026-06-20 03:48:14
+==================================================
+
+1. RESULTADOS DE AUDITORIA:
+   - Validacion NETCONF  : [CONFORME]
+   - Validacion RESTCONF : [CONFORME]
+   - Trazabilidad (Diff) : [CAMBIOS DETECTADOS]
+
+2. ESTADO DE IMPLEMENTACION:
+   El equipo ha sido aprovisionado correctamente y
+   cumple con el 100% de los parametros corporativos
+   solicitados en la pauta de configuracion.
+
+3. ESTADO FINAL DEL TICKET:
+   [ CONFORME ]
+==================================================
+

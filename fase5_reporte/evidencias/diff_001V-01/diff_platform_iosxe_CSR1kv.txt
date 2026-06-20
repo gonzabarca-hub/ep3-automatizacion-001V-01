@@ -1,0 +1,6 @@
+--- baseline_001V-01/platform_iosxe_CSR1kv.txt
++++ snapshot_final_001V-01/platform_iosxe_CSR1kv.txt
+@@ -1,5 +1,5 @@
+- hostname: CSR1kv
++ hostname: RTR-FRIGOSUR
+  os: iosxe
