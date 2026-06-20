@@ -1,0 +1,8 @@
+=== BASELINE SNAPSHOT ===
+Alumno: 001V-01
+Fecha: Sat 20 Jun 2026 03:08:46 AM UTC
+Host: labvm
+================
+[1m[31m
+Argument should be a path to a pyATS testbed file, or a pyATS Testbed object not testbed_001V-01.yaml[0m[39m
+
